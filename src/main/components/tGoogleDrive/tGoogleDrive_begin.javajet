@@ -77,7 +77,7 @@
 	if (remoteSearchModifiedFrom == null || remoteSearchModifiedFrom.trim().isEmpty()) {
 		remoteSearchModifiedFrom = "null";
 	}
-	String remoteSearchModifiedTo = ElementParameterParser.getValue(node, "__REMOTE_FILTER_MODIFYIED_TO__");
+	String remoteSearchModifiedTo = ElementParameterParser.getValue(node, "__REMOTE_FILTER_MODIFYIED_UNTIL__");
 	if (remoteSearchModifiedTo == null || remoteSearchModifiedTo.trim().isEmpty()) {
 		remoteSearchModifiedTo = "null";
 	}
@@ -102,8 +102,6 @@
     		hasIterate = true;
     	}
     }
-    String permOwner = ElementParameterParser.getValue(node, "__PERMISSION_AS_OWNER__");
-    boolean permOwnerSendEmail = "true".equals(ElementParameterParser.getValue(node, "__PERMISSION_AS_OWNER_SEND_EMAIL__"));
     String permReader = ElementParameterParser.getValue(node, "__PERMISSION_AS_READER__");
     boolean permReaderSendEmail = "true".equals(ElementParameterParser.getValue(node, "__PERMISSION_AS_READER_SEND_EMAIL__"));
     String permWriter = ElementParameterParser.getValue(node, "__PERMISSION_AS_WRITER__");
@@ -327,9 +325,6 @@
 			<%=createRemoteDir%>, // createRemoteDir
 			<%=overwrite%>);      // overwrite
 		if (file_<%=cid%> != null) {
-<%  if (permOwner != null && permOwner.trim().isEmpty() == false) { %>
-   			<%=cid%>.setPermissionAsOwner(file_<%=cid%>.getId(), <%=permOwner%>, <%=permOwnerSendEmail%>);
-<%  } %>
 <%  if (permReader != null && permReader.trim().isEmpty() == false) { %>
    			<%=cid%>.setPermissionAsReader(file_<%=cid%>.getId(), <%=permReader%>, <%=permReaderSendEmail%>);
 <%  } %>
