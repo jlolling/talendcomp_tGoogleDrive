@@ -5,3 +5,6 @@
 * Can make notifications after uploading files and assigning user rights.
 
 This component is available on Talend Exchange: https://exchange.talend.com
+
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.
