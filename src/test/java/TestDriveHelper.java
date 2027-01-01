@@ -44,7 +44,7 @@ public class TestDriveHelper {
 		h.setUseApplicationClientID(true);
 		h.setUseOnlyDriveFileScopeForClientId(true);
 		h.setAccountEmail("jan.lolling@gmail.com");
-		h.setClientSecretFile("/Users/jlolling/development/testdata/ga/config/client_secret_503880615382-a7rop1easl2maqbul8u7arnd42hgiolu.apps.googleusercontent.com.json");
+		h.setClientSecretFile("/Users/jlolling/development/testdata/ga/config/client_secret_drive.json");
 		System.out.println("Initialise client...");
 		h.initializeClient();
 		return h;
@@ -63,7 +63,7 @@ public class TestDriveHelper {
 		DriveHelper h = getDriverHelper();
 		System.out.println("Get...");
 		String fileId = "0B1aeMk_qSLEkV1VaSGhEYlVXd0U";
-		File f = h.downloadById(fileId, "/Users/jan/Desktop/", null, true);
+		File f = h.downloadById(fileId, "/Users/jlolling/development/testdata/ga/drive/", null, true);
 		printOut(f);
 		System.out.println("Done.");
 	}
