@@ -44,7 +44,7 @@ public class TestDriveHelper {
 		h.setUseApplicationClientID(true);
 		h.setUseOnlyDriveFileScopeForClientId(true);
 		h.setAccountEmail("jan.lolling@gmail.com");
-		h.setClientSecretFile("/Data/Talend/testdata/ga/config/client_secret_503880615382-a7rop1easl2maqbul8u7arnd42hgiolu.apps.googleusercontent.com.json");
+		h.setClientSecretFile("/Users/jlolling/development/testdata/ga/config/client_secret_503880615382-a7rop1easl2maqbul8u7arnd42hgiolu.apps.googleusercontent.com.json");
 		System.out.println("Initialise client...");
 		h.initializeClient();
 		return h;
@@ -98,7 +98,7 @@ public class TestDriveHelper {
 	public static void testUpload() throws Exception {
 		DriveHelper h = getDriverHelper();
 		System.out.println("Put...");
-		File f = h.upload("/Data/Talend/testdata/ga/drive/2008-02-14-REST--JUG-Berlin.pdf", null, null, false, true);
+		File f = h.upload("/Users/jlolling/development/testdata/ga/drive/2008-02-14-REST--JUG-Berlin.pdf", null, null, false, true);
 		h.setPermissionAsWriter("0B58W_P4pAxsEZkxWZ3huc184Z3c", "jan.lolling@gmail.com", false);
 		printOut(f);
 		System.out.println("Done.");
